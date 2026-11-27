@@ -32,8 +32,8 @@ def clarity(t60, V, Eq_A, S, c0, dist):
             Clarity C_{80}
     """  
     
-    c80 = 10*np.log10(((t60/13.8*V)*(math.exp(-(Eq_A/S))-math.exp(-((1.104/t60)+(Eq_A/S)))) + (1/(4*math.pi*c0*dist**2)))/
-                      ((t60/13.8*V)*math.exp(-((1.104/t60)+(Eq_A/S))))) 
+    c80 = 10*np.log10(((t60/(13.8*V))*(math.exp(-(Eq_A/S))-math.exp(-((1.104/t60)+(Eq_A/S)))) + (1/(4*math.pi*c0*dist**2)))/
+                      ((t60/(13.8*V))*math.exp(-((1.104/t60)+(Eq_A/S))))) 
     
 #    c80 = 10*np.log10(((math.exp((13.8*t60)/V))*(1+((13.8*V)/(4*math.pi*c0*(dist**2)*t60))))-1) #equation for A<<S or alpha<<1
     
